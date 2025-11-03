@@ -1,22 +1,5 @@
 # YaraDB Python Client - Complete Documentation
 
----
-
-📖 Table of Contents
-
-[Home](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#home) - Introduction and overview
-[Installation](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#installation) - How to install the client
-[Quick Start](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#quick-start) - Get started in 5 minutes
-[API Reference](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#api-reference) - Complete method documentation
-[Error Handling](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#error-handling) - Exception types and handling
-[Advanced Usage](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#advanced-usage) - OCC patterns and batch operations
-[Best Practices](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#best-practices) - Tips for production use
-[Examples](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#examples) - Real-world use cases
-[Troubleshooting](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#troubleshooting) - Common issues and solutions
-[Contributing](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#contributing) - How to contribute to the project
-
----
-
 ## Home
 
 ### Welcome to YaraDB Python Client Documentation
