@@ -2,18 +2,18 @@
 
 ---
 
-## Table of Contents
+📖 Table of Contents
 
-1. [[Home](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#home)](#home)
-2. [[Installation](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#installation)](#installation)
-3. [[Quick Start](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#quick-start)](#quick-start)
-4. [[API Reference](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#api-reference)](#api-reference)
-5. [[Error Handling](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#error-handling)](#error-handling)
-6. [[Advanced Usage](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#advanced-usage)](#advanced-usage)
-7. [[Best Practices](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#best-practices)](#best-practices)
-8. [[Examples](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#examples)](#examples)
-9. [[Troubleshooting](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#troubleshooting)](#troubleshooting)
-10. [[Contributing](https://github.com/illusiOxd/yaradb-client-py/wiki/_new#contributing)](#contributing)
+[Home](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#home) - Introduction and overview
+[Installation](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#installation) - How to install the client
+[Quick Start](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#quick-start) - Get started in 5 minutes
+[API Reference](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#api-reference) - Complete method documentation
+[Error Handling](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#error-handling) - Exception types and handling
+[Advanced Usage](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#advanced-usage) - OCC patterns and batch operations
+[Best Practices](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#best-practices) - Tips for production use
+[Examples](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#examples) - Real-world use cases
+[Troubleshooting](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#troubleshooting) - Common issues and solutions
+[Contributing](https://github.com/illusiOxd/yaradb-client-py/wiki/YaraDB-Client-documentation/_edit#contributing) - How to contribute to the project
 
 ---
 
